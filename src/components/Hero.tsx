@@ -1,11 +1,15 @@
 import React from 'react';
-import { Github, Linkedin, Cpu, HardDrive, Shield, MapPin, Terminal, CheckCircle2 } from 'lucide-react';
+import { Github, Linkedin, Cpu, HardDrive, Shield, MapPin, Terminal, CheckCircle2, FileText, Mail } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { getPersonalInfo } from '../data/portfolioData';
 import { getTranslations } from '../data/translations';
 import profilePic from '../data/yo.jpg';
 
-export const Hero: React.FC = () => {
+interface HeroProps {
+  onOpenCv: () => void;
+}
+
+export const Hero: React.FC<HeroProps> = ({ onOpenCv }) => {
   const { language } = useLanguage();
   const personalInfo = getPersonalInfo(language);
   const t = getTranslations(language);
@@ -89,13 +93,22 @@ export const Hero: React.FC = () => {
                 </div>
               </div>
 
-              {/* Pixel Social Links: GitHub & LinkedIn */}
-              <div className="flex flex-wrap items-center gap-3 pt-0.5">
+              {/* Pixel Action & Social Links: CV, GitHub, LinkedIn & Email */}
+              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-0.5">
+                <button
+                  type="button"
+                  onClick={onOpenCv}
+                  className="pixel-btn px-4 py-2.5 sm:px-5 sm:py-2.5 bg-retro-yellowPastel hover:bg-retro-yellowLight text-retro-ink font-pixel text-[10px] sm:text-xs font-bold border-2 border-retro-border flex items-center gap-2"
+                >
+                  <FileText className="w-4 h-4 text-retro-ink" />
+                  <span>{t.hero.cvBtn}</span>
+                </button>
+
                 <a
                   href={personalInfo.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="pixel-btn px-5 py-2.5 sm:px-6 sm:py-3 bg-retro-greenPastel hover:bg-retro-greenLight text-retro-ink font-pixel text-xs sm:text-sm font-bold border-2 border-retro-border flex items-center gap-2"
+                  className="pixel-btn px-4 py-2.5 sm:px-5 sm:py-2.5 bg-retro-greenPastel hover:bg-retro-greenLight text-retro-ink font-pixel text-[10px] sm:text-xs font-bold border-2 border-retro-border flex items-center gap-2"
                 >
                   <Github className="w-4 h-4 text-retro-ink" />
                   <span>{t.hero.githubBtn}</span>
@@ -105,17 +118,25 @@ export const Hero: React.FC = () => {
                   href={personalInfo.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="pixel-btn px-5 py-2.5 sm:px-6 sm:py-3 bg-retro-cyanPastel hover:bg-retro-cyanLight text-retro-ink font-pixel text-xs sm:text-sm font-bold border-2 border-retro-border flex items-center gap-2"
+                  className="pixel-btn px-4 py-2.5 sm:px-5 sm:py-2.5 bg-retro-cyanPastel hover:bg-retro-cyanLight text-retro-ink font-pixel text-[10px] sm:text-xs font-bold border-2 border-retro-border flex items-center gap-2"
                 >
                   <Linkedin className="w-4 h-4 text-retro-ink" />
                   <span>{t.hero.linkedinBtn}</span>
+                </a>
+
+                <a
+                  href={`mailto:${personalInfo.email}`}
+                  className="pixel-btn px-4 py-2.5 sm:px-5 sm:py-2.5 bg-retro-panel hover:bg-retro-surface text-retro-ink font-pixel text-[10px] sm:text-xs font-bold border-2 border-retro-border flex items-center gap-2"
+                >
+                  <Mail className="w-4 h-4 text-retro-red" />
+                  <span>{t.hero.emailBtn}</span>
                 </a>
               </div>
             </div>
 
             {/* Right Column: Retro Photo Frame & Operator HUD (Wider card, controlled height) */}
             <div className="shrink-0 flex flex-col items-center w-full max-w-[340px] sm:max-w-[380px] lg:w-[410px] xl:w-[440px] mx-auto lg:mx-0 mt-4 lg:mt-0">
-              <div className="w-full bg-retro-surface pixel-box p-3.5 sm:p-4 border-3 border-retro-border">
+              <div className="w-full bg-retro-surface pixel-box p-3.5 sm:p-4">
                 {/* Header bar of the photo frame */}
                 <div className="w-full flex items-center justify-between pb-2 mb-2.5 border-b-2 border-retro-border font-pixel text-[10px] sm:text-xs text-retro-inkMuted px-1">
                   <span className="flex items-center gap-2 text-retro-green font-bold tracking-wider">
@@ -132,11 +153,11 @@ export const Hero: React.FC = () => {
                     alt={personalInfo.name}
                     className="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
                   />
-                  {/* Subtle pixel scanlines/corners */}
-                  <div className="absolute top-1.5 left-1.5 w-2.5 h-2.5 border-t-2 border-l-2 border-retro-sandLight pointer-events-none" />
-                  <div className="absolute top-1.5 right-1.5 w-2.5 h-2.5 border-t-2 border-r-2 border-retro-sandLight pointer-events-none" />
-                  <div className="absolute bottom-1.5 left-1.5 w-2.5 h-2.5 border-b-2 border-l-2 border-retro-sandLight pointer-events-none" />
-                  <div className="absolute bottom-1.5 right-1.5 w-2.5 h-2.5 border-b-2 border-r-2 border-retro-sandLight pointer-events-none" />
+                  {/* Subtle pixel viewfinder corners */}
+                  <div className="absolute top-1.5 left-1.5 w-2.5 h-2.5 border-t-2 border-l-2 border-retro-bg/90 pointer-events-none" />
+                  <div className="absolute top-1.5 right-1.5 w-2.5 h-2.5 border-t-2 border-r-2 border-retro-bg/90 pointer-events-none" />
+                  <div className="absolute bottom-1.5 left-1.5 w-2.5 h-2.5 border-b-2 border-l-2 border-retro-bg/90 pointer-events-none" />
+                  <div className="absolute bottom-1.5 right-1.5 w-2.5 h-2.5 border-b-2 border-r-2 border-retro-bg/90 pointer-events-none" />
                 </div>
 
                 {/* Footer bar of photo */}

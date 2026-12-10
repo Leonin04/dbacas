@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Github, ExternalLink, ChevronLeft, ChevronRight, Film } from 'lucide-react';
+import { Github, ExternalLink, ChevronLeft, ChevronRight, Terminal } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { getProjects } from '../data/portfolioData';
 import { getTranslations } from '../data/translations';
@@ -89,7 +89,7 @@ export const Projects: React.FC = () => {
         {/* Section Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3.5 sm:mb-5 lg:mb-4 shrink-0">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 mb-3.5 sm:mb-4.5 bg-retro-panel border-2 border-retro-border text-retro-green font-pixel text-[8px] sm:text-[9px] font-bold shadow-[2px_2px_0px_#2C221E]">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 mb-3.5 sm:mb-4 bg-retro-panel border-2 border-retro-border text-retro-green font-pixel text-[8px] sm:text-[9px] font-bold shadow-[2px_2px_0px_#2C221E]">
               <span className="w-2 h-2 bg-retro-greenPastel border border-retro-border inline-block animate-pulse" />
               <span>{t.projects.stage}</span>
             </div>
@@ -224,19 +224,30 @@ export const Projects: React.FC = () => {
                               />
                             )
                           ) : (
-                            <div className="w-full h-full flex flex-col items-center justify-center p-2 text-center bg-[#251D18] text-retro-sand font-pixel relative select-none">
+                            <a
+                              href={project.githubUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="w-full h-full flex flex-col items-center justify-center p-3 text-center bg-retro-darkConsole text-retro-bg font-pixel relative group/repo hover:bg-[#2F2621] transition-colors"
+                            >
                               {/* CRT Scanline Effect */}
-                              <div className="absolute inset-0 bg-scanlines opacity-25 pointer-events-none" />
-                              <div className="w-7 h-7 border-2 border-retro-yellowPastel flex items-center justify-center mb-1 bg-retro-surface/30">
-                                <Film className="w-3.5 h-3.5 text-retro-yellowPastel animate-pulse" />
+                              <div className="absolute inset-0 crt-scanlines opacity-40 pointer-events-none" />
+                              <div className="relative z-10 flex flex-col items-center">
+                                <div className="w-8 h-8 border-2 border-retro-greenPastel flex items-center justify-center mb-2 bg-retro-darkConsoleBorder/70">
+                                  <Terminal className="w-4 h-4 text-retro-greenPastel" />
+                                </div>
+                                <span className="text-[8px] sm:text-[9px] text-retro-yellowPastel font-bold uppercase tracking-wider">
+                                  {t.projects.repoPreviewTitle}
+                                </span>
+                                <span className="text-xs sm:text-sm text-retro-bg/80 font-arcade mt-0.5 leading-tight">
+                                  {t.projects.repoPreviewSubtitle}
+                                </span>
+                                <span className="mt-2 inline-flex items-center gap-1 px-2 py-0.5 bg-retro-greenPastel text-retro-ink border border-retro-border text-[7px] sm:text-[8px] font-bold group-hover/repo:bg-retro-greenLight transition-colors">
+                                  <Github className="w-3 h-3" />
+                                  <span>{t.projects.repoPreviewCta}</span>
+                                </span>
                               </div>
-                              <span className="text-[8px] sm:text-[9px] text-retro-yellow font-bold uppercase tracking-wider">
-                                {t.projects.videoLoading}
-                              </span>
-                              <span className="text-[7px] sm:text-[8px] text-retro-sandLight font-arcade mt-0.5 max-w-[200px] truncate">
-                                data/proyectos/{project.videoFolder || project.id}
-                              </span>
-                            </div>
+                            </a>
                           )}
                         </div>
                       </div>

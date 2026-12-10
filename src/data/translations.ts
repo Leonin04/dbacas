@@ -23,8 +23,10 @@ export interface Translations {
     metric2Desc: string;
     metric3Title: string;
     metric3Desc: string;
+    cvBtn: string;
     githubBtn: string;
     linkedinBtn: string;
+    emailBtn: string;
     photoHeader: string;
     photoYear: string;
     photoFootRole: string;
@@ -46,7 +48,9 @@ export interface Translations {
     };
     techChallenge: string;
     functionality: string;
-    videoLoading: string;
+    repoPreviewTitle: string;
+    repoPreviewSubtitle: string;
+    repoPreviewCta: string;
     noProjects: string;
     viewLabel: string;
     prev: string;
@@ -136,8 +140,10 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       metric2Desc: 'Distribuidos y concurrencia',
       metric3Title: 'VISIÓN NEGOCIO & ADE',
       metric3Desc: 'Estrategia y equipo',
-      githubBtn: 'GITHUB /Leonin04',
-      linkedinBtn: 'LINKEDIN /david-bacas',
+      cvBtn: 'VER CV',
+      githubBtn: 'GITHUB',
+      linkedinBtn: 'LINKEDIN',
+      emailBtn: 'EMAIL',
       photoHeader: 'PHOTO::OPERATOR',
       photoYear: '5º CURSO',
       photoFootRole: 'UGR // INF+ADE',
@@ -152,7 +158,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       stage: '[STAGE 01] :: PROYECTOS & DESARROLLO',
       title: 'PROYECTOS DESTACADOS',
       subtitle:
-        'Selección de proyectos reales desarrollados con rigor técnico y valor práctico. Cada tarjeta incluye demostración en vídeo interactivo, desglose del reto de ingeniería y la funcionalidad implementada.',
+        'Selección de proyectos reales desarrollados con rigor técnico y valor práctico. Cada tarjeta incluye vista previa, desglose del reto de ingeniería y la funcionalidad implementada.',
       categories: {
         all: 'Todos',
         design: 'Diseño',
@@ -160,7 +166,9 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       },
       techChallenge: '[RETO TÉCNICO]',
       functionality: '[FUNCIONALIDAD]',
-      videoLoading: 'VÍDEO DEMO EN CARGA',
+      repoPreviewTitle: 'CÓDIGO & ARQUITECTURA',
+      repoPreviewSubtitle: 'Explora el repositorio completo en GitHub',
+      repoPreviewCta: 'VER REPOSITORIO >',
       noProjects: 'No hay proyectos en esta categoría por ahora.',
       viewLabel: 'VISTA:',
       prev: 'ANTERIOR',
@@ -290,8 +298,10 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       metric2Desc: 'Distributed & concurrency',
       metric3Title: 'BUSINESS & BBA VISION',
       metric3Desc: 'Strategy & team',
-      githubBtn: 'GITHUB /Leonin04',
-      linkedinBtn: 'LINKEDIN /david-bacas',
+      cvBtn: 'VIEW CV',
+      githubBtn: 'GITHUB',
+      linkedinBtn: 'LINKEDIN',
+      emailBtn: 'EMAIL',
       photoHeader: 'PHOTO::OPERATOR',
       photoYear: '5TH YEAR',
       photoFootRole: 'UGR // CS+BBA',
@@ -306,7 +316,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       stage: '[STAGE 01] :: PROJECTS & DEVELOPMENT',
       title: 'FEATURED PROJECTS',
       subtitle:
-        'Curated selection of real-world projects engineered with technical rigor and practical value. Each card features an interactive video demonstration, engineering challenge analysis, and implemented functionality.',
+        'Curated selection of real-world projects engineered with technical rigor and practical value. Each card features a visual preview, engineering challenge analysis, and implemented functionality.',
       categories: {
         all: 'All',
         design: 'Design',
@@ -314,7 +324,9 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       },
       techChallenge: '[TECH CHALLENGE]',
       functionality: '[FUNCTIONALITY]',
-      videoLoading: 'VIDEO DEMO LOADING',
+      repoPreviewTitle: 'CODE & ARCHITECTURE',
+      repoPreviewSubtitle: 'Explore the full repository on GitHub',
+      repoPreviewCta: 'VIEW REPOSITORY >',
       noProjects: 'No projects found in this category.',
       viewLabel: 'VIEW:',
       prev: 'PREV',

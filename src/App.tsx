@@ -22,7 +22,7 @@ export const App: React.FC = () => {
 
         {/* Main Content */}
         <main className="relative z-10 flex-1">
-          <Hero />
+          <Hero onOpenCv={() => setCvModalOpen(true)} />
           <Projects />
           <TechStack />
           <AboutMe onOpenCv={() => setCvModalOpen(true)} />

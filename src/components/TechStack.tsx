@@ -166,7 +166,7 @@ export const TechStack: React.FC = () => {
         </div>
 
         {/* Console Reader Panel */}
-        <div className="bg-retro-panel pixel-box border-3 border-retro-border p-3 sm:p-4 relative overflow-visible lg:overflow-hidden flex-1 flex flex-col justify-between">
+        <div className="bg-retro-panel pixel-box p-3 sm:p-4 relative overflow-visible lg:overflow-hidden flex-1 flex flex-col justify-between">
           {/* Console Header Bar */}
           <div className="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-retro-border font-pixel text-[9px] sm:text-[10px]">
             <div className="flex items-center gap-2 text-retro-ink">
