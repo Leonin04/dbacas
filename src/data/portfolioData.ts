@@ -301,19 +301,19 @@ const SKILL_CATEGORIES_EN: SkillCategory[] = [
 const CV_DATA_ES: CvData = {
   name: "David Bacas Posadas",
   title: "Doble Grado en Ingeniería Informática y ADE · Mención en Ingeniería del Software",
-  summary: "Estudiante de 5º curso en la Universidad de Granada (UGR) con perfil híbrido técnico y de negocio. Enfocado en desarrollo de software, algoritmia y sistemas distribuidos, con capacidad analítica financiera y experiencia académica internacional.",
+  summary: "Estudiante de 5º curso en la UGR con perfil híbrido técnico y de negocio. Enfocado en desarrollo de software, algoritmia y sistemas distribuidos, con base financiera y experiencia internacional.",
   education: [
     {
       degree: "Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (ADE)",
       institution: "Universidad de Granada (UGR), España",
       period: "2022 – 2027 · 5º Curso",
-      details: "Mención en Ingeniería del Software · Algoritmia, sistemas distribuidos, POO y análisis financiero."
+      details: "Mención en Ingeniería del Software · Algoritmia, sistemas distribuidos, POO y finanzas."
     },
     {
       degree: "Movilidad Académica Internacional — Tailandia",
       institution: "Programa de Movilidad Internacional · UGR",
       period: "Ago. 2024 – Dic. 2024",
-      details: "Estudios universitarios cursados en inglés en entorno multicultural; adaptación y trabajo en equipo."
+      details: "Estudios universitarios en inglés en entorno multicultural; adaptación y trabajo en equipo."
     }
   ],
   projects: [
@@ -322,7 +322,7 @@ const CV_DATA_ES: CvData = {
       stack: "React · Vite · Node.js · API REST",
       githubUrl: "https://github.com/LasanaTeam/Casino",
       highlights: [
-        "Arquitectura cliente-servidor desacoplada con sincronización en tiempo real y flujo de apuestas.",
+        "Arquitectura cliente-servidor desacoplada con sincronización en tiempo real.",
         "Paneles independientes para jugadores y administración desarrollados en equipo."
       ]
     },
@@ -331,7 +331,7 @@ const CV_DATA_ES: CvData = {
       stack: "PHP · Twig · MySQL · JavaScript",
       githubUrl: "https://github.com/Leonin04/IncidenciasMolvizar",
       highlights: [
-        "Portal ciudadano de reporte y seguimiento de incidencias municipales con persistencia en MySQL.",
+        "Portal ciudadano de reporte y seguimiento municipal con persistencia en MySQL.",
         "Backend en PHP con plantillas Twig y panel de gestión para el ayuntamiento."
       ]
     },
@@ -340,8 +340,8 @@ const CV_DATA_ES: CvData = {
       stack: "Java · Ruby · Swing GUI · CLI",
       githubUrl: "https://github.com/Leonin04/IrrGarten",
       highlights: [
-        "Juego de laberinto por turnos implementado en paralelo en Java y Ruby con paridad funcional.",
-        "Diseño modular con POO avanzada, polimorfismo y desacoplamiento entre lógica e interfaz."
+        "Juego de laberinto por turnos implementado en paralelo en Java y Ruby con paridad.",
+        "Diseño modular con POO avanzada, polimorfismo y separación entre lógica e interfaz."
       ]
     },
     {
@@ -349,7 +349,7 @@ const CV_DATA_ES: CvData = {
       stack: "Three.js · WebGL · JavaScript · Python",
       githubUrl: "https://github.com/Leonin04/FrogOff",
       highlights: [
-        "Videojuego 3D en navegador con modelado íntegro, detección de colisiones y cámara fluida sobre WebGL."
+        "Videojuego 3D en navegador sobre WebGL con modelado, colisiones y cámara fluida."
       ]
     }
   ],
@@ -380,19 +380,19 @@ const CV_DATA_ES: CvData = {
 const CV_DATA_EN: CvData = {
   name: "David Bacas Posadas",
   title: "Double Degree in Computer Engineering & BBA · Software Engineering Major",
-  summary: "5th-year student at the University of Granada (UGR) combining software engineering rigor with business and financial acumen. Focused on full-stack development, algorithms, and distributed systems, backed by international academic experience.",
+  summary: "5th-year student at UGR combining software engineering rigor with business and financial acumen. Focused on full-stack development, algorithms, and distributed systems, with international experience.",
   education: [
     {
       degree: "Double Degree in Computer Engineering and Business Administration (BBA)",
       institution: "University of Granada (UGR), Spain",
       period: "2022 – 2027 · 5th Year",
-      details: "Major in Software Engineering · Algorithms, distributed systems, OOP, and financial analysis."
+      details: "Major in Software Engineering · Algorithms, distributed systems, OOP, and finance."
     },
     {
       degree: "International Academic Mobility — Thailand",
       institution: "International Mobility Program · UGR",
       period: "Aug 2024 – Dec 2024",
-      details: "University coursework completed in English within a multicultural environment; cross-cultural teamwork."
+      details: "University coursework in English within a multicultural environment; cross-cultural teamwork."
     }
   ],
   projects: [
@@ -401,8 +401,8 @@ const CV_DATA_EN: CvData = {
       stack: "React · Vite · Node.js · REST API",
       githubUrl: "https://github.com/LasanaTeam/Casino",
       highlights: [
-        "Decoupled client-server architecture with real-time synchronization and secure betting workflows.",
-        "Dedicated views and management dashboards for both players and administrators."
+        "Decoupled client-server architecture with real-time synchronization.",
+        "Built dedicated player views and admin management dashboards in a team."
       ]
     },
     {
@@ -410,8 +410,8 @@ const CV_DATA_EN: CvData = {
       stack: "PHP · Twig · MySQL · JavaScript",
       githubUrl: "https://github.com/Leonin04/IncidenciasMolvizar",
       highlights: [
-        "Citizen municipal incident reporting and tracking portal with relational MySQL persistence.",
-        "PHP backend using Twig templates and an administrative dashboard for town council management."
+        "Citizen municipal incident reporting portal backed by relational MySQL.",
+        "PHP backend with Twig templates and a town council management dashboard."
       ]
     },
     {
@@ -419,8 +419,8 @@ const CV_DATA_EN: CvData = {
       stack: "Java · Ruby · Swing GUI · CLI",
       githubUrl: "https://github.com/Leonin04/IrrGarten",
       highlights: [
-        "Turn-based survival maze game built across both Java and Ruby with full functional parity.",
-        "Modular architecture applying advanced OOP, polymorphism, and UI/logic separation."
+        "Turn-based maze game built across Java and Ruby with full feature parity.",
+        "Modular OOP design applying polymorphism and strict UI/logic separation."
       ]
     },
     {
@@ -428,7 +428,7 @@ const CV_DATA_EN: CvData = {
       stack: "Three.js · WebGL · JavaScript · Python",
       githubUrl: "https://github.com/Leonin04/FrogOff",
       highlights: [
-        "In-browser 3D WebGL game featuring custom 3D modeling, collision physics, and smooth camera controls."
+        "In-browser 3D WebGL game with custom modeling, physics, and smooth camera."
       ]
     }
   ],

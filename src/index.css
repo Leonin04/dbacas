@@ -191,7 +191,7 @@
   }
 
   .cv-modal-body > * + * {
-    margin-top: 12px !important;
+    margin-top: 22px !important;
   }
 
   /* Header */
@@ -203,8 +203,8 @@
     gap: 14px !important;
     width: 100% !important;
     border-bottom: 1.5px solid #0f172a !important;
-    padding-bottom: 9px !important;
-    margin-bottom: 4px !important;
+    padding-bottom: 11px !important;
+    margin-bottom: 2px !important;
   }
 
   .cv-print-name {
@@ -282,15 +282,15 @@
     text-transform: uppercase !important;
     color: #0f172a !important;
     border-bottom: 1px solid #cbd5e1 !important;
-    padding-bottom: 3px !important;
-    margin-bottom: 6px !important;
+    padding-bottom: 4px !important;
+    margin-bottom: 9px !important;
     break-after: avoid !important;
     page-break-after: avoid !important;
   }
 
   .cv-print-summary {
     font-size: 8.8pt !important;
-    line-height: 1.45 !important;
+    line-height: 1.48 !important;
     color: #334155 !important;
   }
 
@@ -298,7 +298,7 @@
   .cv-print-list {
     display: flex !important;
     flex-direction: column !important;
-    gap: 8px !important;
+    gap: 11px !important;
   }
 
   .cv-print-entry {
@@ -339,29 +339,29 @@
 
   .cv-print-entry-desc {
     font-size: 8.5pt !important;
-    line-height: 1.4 !important;
+    line-height: 1.45 !important;
     color: #475569 !important;
-    margin-top: 2px !important;
+    margin-top: 3px !important;
   }
 
   .cv-print-bullets {
-    margin-top: 3px !important;
+    margin-top: 4px !important;
     padding-left: 14px !important;
     list-style-position: outside !important;
     font-size: 8.5pt !important;
-    line-height: 1.4 !important;
+    line-height: 1.45 !important;
     color: #334155 !important;
   }
 
   .cv-print-bullets li + li {
-    margin-top: 2px !important;
+    margin-top: 3px !important;
   }
 
   /* Skills 2-column table-like alignment */
   .cv-print-skills-grid {
     display: flex !important;
     flex-direction: column !important;
-    gap: 4px !important;
+    gap: 6px !important;
   }
 
   .cv-print-skill-row {

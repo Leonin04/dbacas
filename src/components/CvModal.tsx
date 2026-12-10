@@ -107,9 +107,9 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
         </div>
 
         {/* Scrollable CV Document Sheet */}
-        <div className="p-6 sm:p-9 lg:px-12 lg:py-10 overflow-y-auto space-y-6 font-cvBody text-slate-800 bg-white cv-modal-body">
+        <div className="p-7 sm:p-10 lg:px-14 lg:py-12 overflow-y-auto space-y-8 font-cvBody text-slate-800 bg-white cv-modal-body">
           {/* Header */}
-          <header className="border-b-2 border-slate-900 pb-4 cv-print-header flex flex-row items-center justify-between gap-6">
+          <header className="border-b-2 border-slate-900 pb-5 cv-print-header flex flex-row items-center justify-between gap-6">
             <div className="flex-1 min-w-0">
               <h1 className="font-cvHeading text-2xl sm:text-[28px] font-bold tracking-tight text-slate-900 leading-tight cv-print-name">
                 {cvData.name}
@@ -171,7 +171,7 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
 
           {/* 1. Profile / Summary */}
           <section className="cv-print-section cv-print-break-avoid">
-            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-1.5 mb-2.5 cv-print-section-title">
+            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-2 mb-3.5 cv-print-section-title">
               {t.cvModal.techSummary}
             </h2>
             <p className="text-[13.5px] sm:text-sm leading-relaxed text-slate-700 cv-print-summary">
@@ -181,10 +181,10 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
 
           {/* 2. Education (Degree + Thailand Mobility) */}
           <section className="cv-print-section cv-print-break-avoid">
-            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-1.5 mb-3 cv-print-section-title">
+            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-2 mb-3.5 cv-print-section-title">
               {t.cvModal.education}
             </h2>
-            <div className="space-y-3.5 cv-print-list">
+            <div className="space-y-4 cv-print-list">
               {cvData.education.map((edu, idx) => (
                 <div key={idx} className="cv-print-entry cv-print-item">
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
@@ -210,10 +210,10 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
 
           {/* 3. Featured Technical Projects */}
           <section className="cv-print-section">
-            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-1.5 mb-3 cv-print-section-title">
+            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-2 mb-3.5 cv-print-section-title">
               {t.cvModal.projects}
             </h2>
-            <div className="space-y-4 cv-print-list">
+            <div className="space-y-5 cv-print-list">
               {cvData.projects.map((proj) => (
                 <div key={proj.title} className="cv-print-entry cv-print-item">
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
@@ -248,10 +248,10 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
 
           {/* 4. Technical & Business Skills */}
           <section className="cv-print-section cv-print-break-avoid">
-            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-1.5 mb-3 cv-print-section-title">
+            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-2 mb-3.5 cv-print-section-title">
               {t.cvModal.skills}
             </h2>
-            <div className="space-y-2 cv-print-skills-grid">
+            <div className="space-y-2.5 cv-print-skills-grid">
               {cvData.skillGroups.map((group) => (
                 <div
                   key={group.label}
@@ -270,7 +270,7 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
 
           {/* 5. Languages */}
           <section className="cv-print-section cv-print-break-avoid">
-            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-1.5 mb-2.5 cv-print-section-title">
+            <h2 className="font-cvHeading text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-slate-900 border-b border-slate-300 pb-2 mb-3 cv-print-section-title">
               {t.cvModal.languages}
             </h2>
             <div className="flex flex-wrap gap-x-8 gap-y-1.5 text-[13px] leading-relaxed text-slate-700 cv-print-languages">
