@@ -2,6 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Metric-matched fallback fonts to prevent Cumulative Layout Shift (CLS) on font swap */
+@font-face {
+  font-family: 'Press Start 2P Fallback';
+  src: local('Courier New'), local('DejaVu Sans Mono'), local('Liberation Mono'), local('Consolas');
+  size-adjust: 166%;
+  ascent-override: 60%;
+  descent-override: 15%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'VT323 Fallback';
+  src: local('Courier New'), local('DejaVu Sans Mono'), local('Liberation Mono'), local('Consolas');
+  size-adjust: 78%;
+  ascent-override: 102%;
+  descent-override: 26%;
+  line-gap-override: 0%;
+}
+
 @layer base {
   :root {
     color-scheme: light;
@@ -24,7 +43,7 @@
   body {
     background-color: #F6F0E6;
     color: #2C221E;
-    font-family: 'VT323', monospace;
+    font-family: 'VT323', 'VT323 Fallback', monospace;
     font-size: 18px;
     letter-spacing: 0.5px;
   }

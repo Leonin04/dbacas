@@ -109,7 +109,7 @@ export const TechStack: React.FC = () => {
                 className={`group relative text-left transition-all duration-150 focus:outline-none ${
                   isSelected
                     ? 'translate-y-0.5'
-                    : 'hover:-translate-y-0.5 opacity-85 hover:opacity-100'
+                    : 'hover:-translate-y-0.5'
                 }`}
                 title={`${skillCategories[idx]?.title || ''}`}
               >

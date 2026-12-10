@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Github, ExternalLink, ChevronLeft, ChevronRight, Terminal } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { getProjects } from '../data/portfolioData';
@@ -30,6 +30,28 @@ export const Projects: React.FC = () => {
   const [activeFilterKey, setActiveFilterKey] = useState<CategoryKey>('all');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [visibleCount, setVisibleCount] = useState(3);
+  const [shouldLoadMedia, setShouldLoadMedia] = useState(false);
+  const sectionRef = useRef<HTMLElement | null>(null);
+
+  // Lazy-load project demo media only when user approaches the Projects section
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setShouldLoadMedia(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldLoadMedia(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '250px 0px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const categories: { key: CategoryKey; label: string }[] = [
     { key: 'all', label: t.projects.categories.all },
@@ -82,6 +104,7 @@ export const Projects: React.FC = () => {
 
   return (
     <section
+      ref={sectionRef}
       id="proyectos"
       className="relative min-h-[calc(100vh-56px)] lg:h-[calc(100vh-56px)] lg:max-h-[calc(100vh-56px)] snap-start flex flex-col justify-between py-4 sm:py-6 lg:py-3 border-b-4 border-retro-border bg-retro-bgAlt overflow-visible lg:overflow-hidden"
     >
@@ -208,18 +231,20 @@ export const Projects: React.FC = () => {
                           {mediaUrl ? (
                             isVideoFile(mediaUrl) ? (
                               <video
-                                src={mediaUrl}
-                                controls
-                                playsInline
-                                muted
+                                src={shouldLoadMedia ? mediaUrl : undefined}
+                                autoPlay
                                 loop
+                                muted
+                                playsInline
                                 preload="metadata"
-                                className="w-full h-full object-cover"
+                                aria-label={`${project.title} demo`}
+                                className="w-full h-full object-cover pointer-events-none"
                               />
                             ) : (
                               <img
-                                src={mediaUrl}
+                                src={shouldLoadMedia ? mediaUrl : undefined}
                                 alt={`${project.title} demo`}
+                                loading="lazy"
                                 className="w-full h-full object-cover"
                               />
                             )
@@ -275,20 +300,25 @@ export const Projects: React.FC = () => {
 
         {/* Bottom Carousel Controls: Arrows underneath projects + Dots & Status */}
         <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t-2 border-retro-border/25 font-pixel text-[8px] sm:text-[9px] text-retro-inkMuted shrink-0">
-          {/* Left: Pagination Dots */}
-          <div className="flex items-center gap-1.5">
-            <span className="text-[8px] text-retro-inkLight mr-1">{t.projects.viewLabel}</span>
+          {/* Left: Pagination Dots (24x24px accessible touch targets) */}
+          <div className="flex items-center gap-0.5">
+            <span className="text-[8px] text-retro-ink font-bold mr-1.5">{t.projects.viewLabel}</span>
             {Array.from({ length: maxIndex + 1 }).map((_, idx) => (
               <button
                 key={idx}
+                type="button"
                 onClick={() => setCurrentIndex(idx)}
-                className={`w-2.5 h-2.5 border border-retro-border transition-all ${
-                  currentIndex === idx
-                    ? 'bg-retro-greenPastel scale-110 shadow-[1px_1px_0px_#2C221E]'
-                    : 'bg-retro-panel hover:bg-retro-surfaceAlt'
-                }`}
+                className="w-6 h-6 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-retro-border"
                 aria-label={`Slide ${idx + 1}`}
-              />
+              >
+                <span
+                  className={`w-2.5 h-2.5 border border-retro-border transition-all block ${
+                    currentIndex === idx
+                      ? 'bg-retro-greenPastel scale-110 shadow-[1px_1px_0px_#2C221E]'
+                      : 'bg-retro-panel hover:bg-retro-surfaceAlt'
+                  }`}
+                />
+              </button>
             ))}
           </div>
 

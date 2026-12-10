@@ -48,9 +48,10 @@ export const Footer: React.FC = () => {
 
           {/* Return to top */}
           <button
+            type="button"
             onClick={scrollToTop}
             className="pixel-btn px-2.5 py-1 bg-retro-panel text-retro-ink hover:bg-retro-greenPastel flex items-center gap-1"
-            aria-label={language === 'en' ? 'Back to top' : 'Volver arriba'}
+            aria-label={`${t.footer.top} - ${language === 'en' ? 'Back to top' : 'Volver arriba'}`}
           >
             <span>{t.footer.top}</span>
             <ArrowUp className="w-3 h-3 text-retro-green" />

@@ -40,10 +40,29 @@
     <meta property="twitter:description" content="Portfolio técnico de David Bacas Posadas. Ingeniería del Software, arquitectura de sistemas y visión estratégica de negocio." />
     <meta property="twitter:image" content="https://dbacas.dev/android-chrome-512x512.png" />
 
-    <!-- Google Fonts: Retro 8-bit Fonts + Modern Balanced CV Fonts (Space Grotesk & Inter) -->
+    <!-- Google Fonts: Non-render-blocking load (Retro UI fonts + CV fonts) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&family=Space+Grotesk:wght@500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    </noscript>
   </head>
   <body class="bg-retro-bg text-retro-ink antialiased selection:bg-retro-greenPastel selection:text-retro-ink min-h-screen overflow-x-hidden">
     <!-- Google Tag Manager (noscript) -->

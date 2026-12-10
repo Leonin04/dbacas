@@ -151,6 +151,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCv }) => {
                   <img
                     src={profilePic}
                     alt={personalInfo.name}
+                    width={720}
+                    height={693}
+                    fetchPriority="high"
                     className="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
                   />
                   {/* Subtle pixel viewfinder corners */}
