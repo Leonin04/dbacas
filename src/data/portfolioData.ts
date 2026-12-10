@@ -306,13 +306,13 @@ const CV_DATA_ES: CvData = {
     {
       degree: "Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (ADE)",
       institution: "Universidad de Granada (UGR), España",
-      period: "5º Curso Activo",
+      period: "2022 – 2027 · 5º Curso",
       details: "Mención en Ingeniería del Software · Estructuras de datos, sistemas distribuidos, POO, análisis financiero y dirección estratégica."
     },
     {
       degree: "Movilidad Académica Internacional — Tailandia (Intercambio / Erasmus)",
       institution: "Programa de Movilidad Internacional · UGR",
-      period: "Estancia Internacional",
+      period: "Ago. 2024 – Dic. 2024",
       details: "Estudios universitarios cursados íntegramente en inglés en entorno multicultural; adaptación, autonomía y trabajo en equipo internacional."
     }
   ],
@@ -381,7 +381,7 @@ const CV_DATA_ES: CvData = {
   ],
   languages: [
     { name: "Español", level: "Nativo" },
-    { name: "Inglés", level: "Competencia profesional y académica (movilidad internacional en Tailandia)" }
+    { name: "Inglés", level: "B2 (TOEFL) · Competencia profesional y académica (movilidad en Tailandia)" }
   ]
 };
 
@@ -393,13 +393,13 @@ const CV_DATA_EN: CvData = {
     {
       degree: "Double Degree in Computer Engineering and Business Administration (BBA)",
       institution: "University of Granada (UGR), Spain",
-      period: "5th Year Active",
+      period: "2022 – 2027 · 5th Year",
       details: "Major in Software Engineering · Data structures, distributed systems, OOP, financial analysis, and corporate strategy."
     },
     {
       degree: "International Academic Mobility — Thailand (Exchange / Erasmus)",
       institution: "International Mobility Program · UGR",
-      period: "International Stay",
+      period: "Aug 2024 – Dec 2024",
       details: "University coursework completed in English within a multicultural environment; adaptability, autonomy, and cross-cultural teamwork."
     }
   ],
@@ -468,7 +468,7 @@ const CV_DATA_EN: CvData = {
   ],
   languages: [
     { name: "Spanish", level: "Native" },
-    { name: "English", level: "Professional & academic proficiency (international mobility in Thailand)" }
+    { name: "English", level: "B2 (TOEFL) · Professional & academic proficiency (international mobility in Thailand)" }
   ]
 };
 
