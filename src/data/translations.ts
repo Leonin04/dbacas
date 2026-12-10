@@ -99,14 +99,15 @@ export interface Translations {
     pdfMobile: string;
     closeBtn: string;
     closeModalAria: string;
+    photoLabel: string;
+    photoOn: string;
+    photoOff: string;
+    photoToggleTitle: string;
     techSummary: string;
-    stackCapabilities: string;
-    experience: string;
     education: string;
-    emailLabel: string;
-    linkedinLabel: string;
-    githubLabel: string;
-    locationLabel: string;
+    projects: string;
+    skills: string;
+    languages: string;
     locationValue: string;
   };
 }
@@ -249,19 +250,20 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       top: 'TOP',
     },
     cvModal: {
-      dossier: 'DOSSIER',
+      dossier: 'CV',
       printPdf: 'IMPRIMIR / PDF',
       pdfMobile: 'PDF',
       closeBtn: '[ CERRAR ]',
       closeModalAria: 'Cerrar modal',
-      techSummary: '// RESUMEN TÉCNICO',
-      stackCapabilities: '// STACK & CAPACIDADES',
-      experience: '// TRAYECTORIA',
-      education: '// EDUCACIÓN',
-      emailLabel: 'EMAIL:',
-      linkedinLabel: 'LINKEDIN:',
-      githubLabel: 'GITHUB:',
-      locationLabel: 'UBICACIÓN:',
+      photoLabel: 'FOTO',
+      photoOn: 'ON',
+      photoOff: 'OFF',
+      photoToggleTitle: 'Incluir u ocultar foto en el CV / PDF',
+      techSummary: 'PERFIL',
+      education: 'EDUCACIÓN',
+      projects: 'PROYECTOS TÉCNICOS DESTACADOS',
+      skills: 'HABILIDADES TÉCNICAS Y DE NEGOCIO',
+      languages: 'IDIOMAS',
       locationValue: 'Granada, España',
     },
   },
@@ -402,19 +404,20 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       top: 'TOP',
     },
     cvModal: {
-      dossier: 'DOSSIER',
+      dossier: 'CV',
       printPdf: 'PRINT / PDF',
       pdfMobile: 'PDF',
       closeBtn: '[ CLOSE ]',
       closeModalAria: 'Close modal',
-      techSummary: '// TECHNICAL SUMMARY',
-      stackCapabilities: '// STACK & CAPABILITIES',
-      experience: '// EXPERIENCE',
-      education: '// EDUCATION',
-      emailLabel: 'EMAIL:',
-      linkedinLabel: 'LINKEDIN:',
-      githubLabel: 'GITHUB:',
-      locationLabel: 'LOCATION:',
+      photoLabel: 'PHOTO',
+      photoOn: 'ON',
+      photoOff: 'OFF',
+      photoToggleTitle: 'Include or hide photo in CV / PDF',
+      techSummary: 'PROFILE',
+      education: 'EDUCATION',
+      projects: 'FEATURED TECHNICAL PROJECTS',
+      skills: 'TECHNICAL & BUSINESS SKILLS',
+      languages: 'LANGUAGES',
       locationValue: 'Granada, Spain',
     },
   },

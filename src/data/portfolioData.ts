@@ -16,25 +16,38 @@ export interface PersonalInfo {
   email: string;
 }
 
-export interface CvExperience {
-  role: string;
-  company: string;
-  period: string;
-  description: string;
-}
-
 export interface CvEducation {
   degree: string;
   institution: string;
-  year: string;
+  period: string;
+  details?: string;
+}
+
+export interface CvProject {
+  title: string;
+  stack: string;
+  githubUrl: string;
+  highlights: string[];
+}
+
+export interface CvSkillGroup {
+  label: string;
+  items: string;
+}
+
+export interface CvLanguageItem {
+  name: string;
+  level: string;
 }
 
 export interface CvData {
   name: string;
   title: string;
   summary: string;
-  experience: CvExperience[];
   education: CvEducation[];
+  projects: CvProject[];
+  skillGroups: CvSkillGroup[];
+  languages: CvLanguageItem[];
 }
 
 // -------------------------------------------------------------
@@ -287,89 +300,175 @@ const SKILL_CATEGORIES_EN: SkillCategory[] = [
 // -------------------------------------------------------------
 const CV_DATA_ES: CvData = {
   name: "David Bacas Posadas",
-  title: "Doble Grado en Ingeniería Informática y ADE | 5º Curso - UGR",
-  summary: "Estudiante de 5º curso del Doble Grado en Ingeniería Informática y ADE en la Universidad de Granada (UGR), cursando la mención en Ingeniería del Software. Apasionado por la tecnología, orientado a la creación de software que aporte valor real a los usuarios y habituado al desarrollo de proyectos independientes y aprendizaje continuo. Combino rigor en arquitectura técnica y desarrollo con capacidad de análisis financiero, gestión empresarial y trabajo en equipo.",
-  experience: [
-    {
-      role: "Ingeniería del Software & Proyectos Independientes",
-      company: "Desarrollo de Software & Prototipado",
-      period: "Actualidad",
-      description: "Desarrollo de proyectos independientes explorando gráficos interactivos en el navegador, videojuegos modulares y aplicaciones orientadas al usuario final. Aprendizaje continuo de nuevas tecnologías y enfoques de arquitectura."
-    },
-    {
-      role: "Sistemas Distribuidos & Concurrencia",
-      company: "Arquitectura & Sincronización en Red",
-      period: "Especialización Técnica",
-      description: "Diseño e implementación de arquitecturas distribuidas, coordinación multi-servidor mediante protocolos de red, exclusión mutua y programación orientada a objetos."
-    },
-    {
-      role: "Estructuras de Datos & Algoritmia Avanzada",
-      company: "Optimización & Computación",
-      period: "Fundamentos Técnicos",
-      description: "Diseño e implementación de estructuras de datos no lineales, optimización de trayectorias en redes complejas, paradigmas algorítmicos avanzados y análisis de eficiencia computacional."
-    },
-    {
-      role: "Fundamentos de Ingeniería & Gestión de Sistemas",
-      company: "Ingeniería de Sistemas & Linux",
-      period: "Base Tecnológica",
-      description: "Gestión estricta de memoria, desarrollo modular de bajo nivel, automatización de tareas en entornos Linux y modelado de lógica computacional."
-    }
-  ],
+  title: "Doble Grado en Ingeniería Informática y ADE (5º Curso) · Mención en Ingeniería del Software",
+  summary: "Estudiante de 5º curso del Doble Grado en Ingeniería Informática y ADE en la Universidad de Granada (UGR), especializado en Ingeniería del Software. Combino rigor técnico en algoritmia, sistemas distribuidos y desarrollo web con análisis financiero, visión de producto y experiencia académica internacional.",
   education: [
     {
       degree: "Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (ADE)",
       institution: "Universidad de Granada (UGR), España",
-      year: "5º Curso Activo"
+      period: "5º Curso Activo",
+      details: "Mención en Ingeniería del Software · Estructuras de datos, sistemas distribuidos, POO, análisis financiero y dirección estratégica."
     },
     {
-      degree: "Mención en Ingeniería del Software",
-      institution: "Universidad de Granada (UGR)",
-      year: "En curso"
+      degree: "Movilidad Académica Internacional — Tailandia (Intercambio / Erasmus)",
+      institution: "Programa de Movilidad Internacional · UGR",
+      period: "Estancia Internacional",
+      details: "Estudios universitarios cursados íntegramente en inglés en entorno multicultural; adaptación, autonomía y trabajo en equipo internacional."
     }
+  ],
+  projects: [
+    {
+      title: "Casino Online",
+      stack: "React · Vite · Node.js · API REST · JavaScript",
+      githubUrl: "https://github.com/LasanaTeam/Casino",
+      highlights: [
+        "Arquitectura cliente-servidor desacoplada con sincronización en tiempo real y gestión segura del flujo de apuestas.",
+        "Paneles independientes para jugadores y administración desarrollados en equipo."
+      ]
+    },
+    {
+      title: "Incidencias Molvízar",
+      stack: "PHP · Twig · MySQL · JavaScript · HTML5/CSS3",
+      githubUrl: "https://github.com/Leonin04/IncidenciasMolvizar",
+      highlights: [
+        "Portal ciudadano para reporte y seguimiento de incidencias municipales con persistencia relacional en MySQL.",
+        "Backend en PHP con plantillas Twig y panel de gestión administrativa para el ayuntamiento."
+      ]
+    },
+    {
+      title: "IrrGarten",
+      stack: "Java · Ruby · Swing GUI · CLI · Patrones de Diseño",
+      githubUrl: "https://github.com/Leonin04/IrrGarten",
+      highlights: [
+        "Juego de laberinto y combate por turnos implementado en paralelo en Java y Ruby manteniendo paridad funcional.",
+        "Aplicación estricta de POO avanzada, polimorfismo y desacoplamiento entre lógica e interfaz (GUI Swing y CLI)."
+      ]
+    },
+    {
+      title: "FrogOff",
+      stack: "Three.js · WebGL · JavaScript · Modelado 3D · Python",
+      githubUrl: "https://github.com/Leonin04/FrogOff",
+      highlights: [
+        "Videojuego 3D en navegador sobre WebGL con modelado íntegro, físicas, detección de colisiones y cámara fluida."
+      ]
+    },
+    {
+      title: "Goiko Finder",
+      stack: "UX Research · Usability Testing · Figma · HTML/CSS",
+      githubUrl: "https://github.com/DIUGrupoColesterMax/UX_CaseStudyColesterMax",
+      highlights: [
+        "Auditoría heurística y rediseño de arquitectura de interacción con búsqueda predictiva y prototipo de alta fidelidad."
+      ]
+    }
+  ],
+  skillGroups: [
+    {
+      label: "Lenguajes",
+      items: "C++, Java, Ruby, JavaScript, PHP, SQL, Bash / Shell"
+    },
+    {
+      label: "Web, Gráficos & Herramientas",
+      items: "React, Vite, Node.js, Twig, MySQL, Three.js / WebGL, HTML5, CSS3, Godot Engine, Figma, Git, Linux"
+    },
+    {
+      label: "Ingeniería & Sistemas",
+      items: "Estructuras de Datos (árboles AVL, grafos), Algoritmia (Dijkstra, A*, Greedy, D&C, Backtracking), POO, Patrones de Diseño, UML, Sistemas Distribuidos"
+    },
+    {
+      label: "ADE & Gestión",
+      items: "Análisis de Estados Financieros (Balance, PyG), Valoración de Flujos y Proyectos, Micro/Macroeconomía, Trabajo en Equipo"
+    }
+  ],
+  languages: [
+    { name: "Español", level: "Nativo" },
+    { name: "Inglés", level: "Competencia profesional y académica (movilidad internacional en Tailandia)" }
   ]
 };
 
 const CV_DATA_EN: CvData = {
   name: "David Bacas Posadas",
-  title: "Double Degree in Computer Engineering and Business Administration | 5th Year - UGR",
-  summary: "5th-year student of the Double Degree in Computer Engineering and Business Administration (BBA) at the University of Granada (UGR), majoring in Software Engineering. Passionate about technology, focused on building impactful software that delivers tangible value to users, and accustomed to independent project development and lifelong learning. I combine technical architecture and development rigor with financial acumen, business management, and teamwork.",
-  experience: [
-    {
-      role: "Software Engineering & Independent Projects",
-      company: "Software Development & Prototyping",
-      period: "Present",
-      description: "Development of independent projects exploring in-browser interactive graphics, modular games, and user-centric applications. Continuous learning in cutting-edge tech stacks and software architectures."
-    },
-    {
-      role: "Distributed Systems & Concurrency",
-      company: "Architecture & Network Synchronization",
-      period: "Technical Specialization",
-      description: "Design and implementation of distributed architectures, multi-server network coordination, mutual exclusion algorithms, and object-oriented concurrent programming."
-    },
-    {
-      role: "Data Structures & Advanced Algorithms",
-      company: "Optimization & Computation",
-      period: "Core Foundations",
-      description: "Design and implementation of non-linear data structures, route optimization in complex networks, advanced algorithmic paradigms, and computational complexity analysis."
-    },
-    {
-      role: "Engineering Foundations & Systems Management",
-      company: "Systems Engineering & Linux",
-      period: "Technical Foundation",
-      description: "Strict memory management, low-level modular development, task automation in Linux environments, and computational logic modeling."
-    }
-  ],
+  title: "Double Degree in Computer Engineering & Business Administration (5th Year) · Software Engineering Major",
+  summary: "5th-year Double Degree student in Computer Engineering and Business Administration (BBA) at the University of Granada (UGR), majoring in Software Engineering. I combine technical rigor in algorithms, distributed systems, and web development with financial acumen, product vision, and international academic experience.",
   education: [
     {
       degree: "Double Degree in Computer Engineering and Business Administration (BBA)",
       institution: "University of Granada (UGR), Spain",
-      year: "5th Year Active"
+      period: "5th Year Active",
+      details: "Major in Software Engineering · Data structures, distributed systems, OOP, financial analysis, and corporate strategy."
     },
     {
-      degree: "Major in Software Engineering",
-      institution: "University of Granada (UGR)",
-      year: "In progress"
+      degree: "International Academic Mobility — Thailand (Exchange / Erasmus)",
+      institution: "International Mobility Program · UGR",
+      period: "International Stay",
+      details: "University coursework completed in English within a multicultural environment; adaptability, autonomy, and cross-cultural teamwork."
     }
+  ],
+  projects: [
+    {
+      title: "Casino Online",
+      stack: "React · Vite · Node.js · REST API · JavaScript",
+      githubUrl: "https://github.com/LasanaTeam/Casino",
+      highlights: [
+        "Decoupled client-server architecture with real-time synchronization and secure betting flow management.",
+        "Built dedicated views and management dashboards for both players and administrators."
+      ]
+    },
+    {
+      title: "Incidencias Molvízar",
+      stack: "PHP · Twig · MySQL · JavaScript · HTML5/CSS3",
+      githubUrl: "https://github.com/Leonin04/IncidenciasMolvizar",
+      highlights: [
+        "Citizen municipal incident reporting and tracking portal backed by relational MySQL persistence.",
+        "PHP backend with Twig templating and an administrative dashboard for town council operations."
+      ]
+    },
+    {
+      title: "IrrGarten",
+      stack: "Java · Ruby · Swing GUI · CLI · Design Patterns",
+      githubUrl: "https://github.com/Leonin04/IrrGarten",
+      highlights: [
+        "Turn-based survival maze game implemented across both Java and Ruby with full feature parity.",
+        "Applied advanced OOP, polymorphism, and clean separation between game logic and UI (Swing GUI & CLI)."
+      ]
+    },
+    {
+      title: "FrogOff",
+      stack: "Three.js · WebGL · JavaScript · 3D Modeling · Python",
+      githubUrl: "https://github.com/Leonin04/FrogOff",
+      highlights: [
+        "In-browser 3D WebGL maze game featuring custom 3D models, physics, collision detection, and smooth camera controls."
+      ]
+    },
+    {
+      title: "Goiko Finder",
+      stack: "UX Research · Usability Testing · Figma · HTML/CSS",
+      githubUrl: "https://github.com/DIUGrupoColesterMax/UX_CaseStudyColesterMax",
+      highlights: [
+        "Heuristic usability audit and interaction architecture redesign with predictive search and high-fidelity prototyping."
+      ]
+    }
+  ],
+  skillGroups: [
+    {
+      label: "Languages",
+      items: "C++, Java, Ruby, JavaScript, PHP, SQL, Bash / Shell"
+    },
+    {
+      label: "Web, Graphics & Tools",
+      items: "React, Vite, Node.js, Twig, MySQL, Three.js / WebGL, HTML5, CSS3, Godot Engine, Figma, Git, Linux"
+    },
+    {
+      label: "Engineering & Systems",
+      items: "Data Structures (AVL trees, graphs), Algorithms (Dijkstra, A*, Greedy, D&C, Backtracking), OOP, Design Patterns, UML, Distributed Systems"
+    },
+    {
+      label: "Business & Management",
+      items: "Financial Statement Analysis (Balance Sheet, P&L), Cash Flow & Project Valuation, Micro/Macroeconomics, Teamwork"
+    }
+  ],
+  languages: [
+    { name: "Spanish", level: "Native" },
+    { name: "English", level: "Professional & academic proficiency (international mobility in Thailand)" }
   ]
 };
 

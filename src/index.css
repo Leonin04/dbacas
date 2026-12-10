@@ -115,12 +115,12 @@
 }
 
 /* ==========================================================================
-   A4 PRINT STYLES FOR CV / DOSSIER
+   A4 PRINT STYLES FOR CV / RESUME (1-PAGE ATS-FRIENDLY HARVARD STYLE)
    ========================================================================== */
 @media print {
   @page {
     size: A4 portrait;
-    margin: 10mm 12mm;
+    margin: 9mm 11mm;
   }
 
   /* Hide background website and interactive controls */
@@ -138,8 +138,8 @@
     background: #ffffff !important;
     color: #0f172a !important;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
-    font-size: 10pt !important;
-    line-height: 1.4 !important;
+    font-size: 9.5pt !important;
+    line-height: 1.32 !important;
     height: auto !important;
     min-height: auto !important;
     overflow: visible !important;
@@ -148,7 +148,7 @@
     letter-spacing: normal !important;
   }
 
-  /* Unbox modal overlay to fill A4 page naturally without fixed duplication */
+  /* Unbox modal overlay to fill A4 page naturally */
   .cv-modal-overlay {
     position: static !important;
     display: block !important;
@@ -190,7 +190,11 @@
     color: #0f172a !important;
   }
 
-  /* Print specific element rules for crisp readability */
+  .cv-modal-body > * + * {
+    margin-top: 8px !important;
+  }
+
+  /* Header */
   .cv-print-header {
     display: flex !important;
     flex-direction: row !important;
@@ -198,13 +202,52 @@
     justify-content: space-between !important;
     gap: 12px !important;
     width: 100% !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-    border-bottom: 2px solid #0f172a !important;
-    padding-bottom: 10px !important;
-    margin-bottom: 14px !important;
+    border-bottom: 1.5px solid #0f172a !important;
+    padding-bottom: 7px !important;
+    margin-bottom: 6px !important;
   }
 
+  .cv-print-name {
+    font-size: 18pt !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.3px !important;
+    color: #0f172a !important;
+    font-family: inherit !important;
+    line-height: 1.1 !important;
+  }
+
+  .cv-print-title {
+    font-size: 9.5pt !important;
+    font-weight: 600 !important;
+    color: #1e3a8a !important;
+    font-family: inherit !important;
+    margin-top: 2px !important;
+  }
+
+  .cv-print-contacts {
+    font-size: 8pt !important;
+    color: #334155 !important;
+    font-weight: 500 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 2px 12px !important;
+    margin-top: 4px !important;
+    font-family: inherit !important;
+  }
+
+  .cv-print-link,
+  .cv-print-proj-link {
+    color: #1e3a8a !important;
+    text-decoration: none !important;
+    font-family: inherit !important;
+  }
+
+  .cv-print-proj-link {
+    font-size: 7.5pt !important;
+    font-weight: 600 !important;
+  }
+
+  /* Optional Photo */
   .cv-print-photo-container {
     display: block !important;
     flex: 0 0 auto !important;
@@ -215,12 +258,11 @@
     padding: 0 !important;
     background: transparent !important;
     border: 1px solid #cbd5e1 !important;
-    border-radius: 4px !important;
+    border-radius: 3px !important;
     box-shadow: none !important;
-    width: 26mm !important;
-    height: 26mm !important;
+    width: 21mm !important;
+    height: 21mm !important;
     overflow: hidden !important;
-    box-sizing: border-box !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -229,131 +271,128 @@
   .cv-print-photo {
     width: 100% !important;
     height: 100% !important;
-    max-width: 100% !important;
-    max-height: 100% !important;
     object-fit: cover !important;
     object-position: center center !important;
     border: none !important;
-    border-radius: 0 !important;
     box-shadow: none !important;
     display: block !important;
   }
 
-  .cv-print-name {
-    font-size: 22pt !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.5px !important;
-    color: #0f172a !important;
-    font-family: inherit !important;
-    line-height: 1.1 !important;
-  }
-
-  .cv-print-title {
-    font-size: 11pt !important;
-    font-weight: 600 !important;
-    color: #1e3a8a !important;
-    font-family: inherit !important;
-    margin-top: 4px !important;
-  }
-
-  .cv-print-contacts {
-    font-size: 8.5pt !important;
-    color: #475569 !important;
-    font-weight: 500 !important;
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 4px 14px !important;
-    margin-top: 8px !important;
-    font-family: inherit !important;
-  }
-
-  .cv-print-contacts span {
-    word-break: break-all !important;
-  }
-
+  /* Section Headings */
   .cv-print-section-title {
-    font-size: 10.5pt !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.5px !important;
+    font-size: 9.5pt !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.6px !important;
     text-transform: uppercase !important;
     color: #0f172a !important;
-    border-bottom: 1.5px solid #cbd5e1 !important;
-    padding-bottom: 4px !important;
-    margin-bottom: 8px !important;
+    border-bottom: 1px solid #94a3b8 !important;
+    padding-bottom: 2px !important;
+    margin-bottom: 5px !important;
     font-family: inherit !important;
     break-after: avoid !important;
     page-break-after: avoid !important;
   }
 
   .cv-print-summary {
-    font-size: 9pt !important;
-    line-height: 1.45 !important;
-    color: #334155 !important;
+    font-size: 8.5pt !important;
+    line-height: 1.35 !important;
+    color: #1e293b !important;
     font-family: inherit !important;
-    text-align: justify !important;
   }
 
-  .cv-print-grid-2 {
-    display: grid !important;
-    grid-template-columns: repeat(2, 1fr) !important;
-    gap: 8px !important;
+  /* Clean unboxed entries */
+  .cv-print-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important;
   }
 
-  .cv-print-card {
-    background: #f8fafc !important;
-    border: 1px solid #cbd5e1 !important;
-    border-radius: 4px !important;
+  .cv-print-entry,
+  .cv-print-skills-box {
+    background: transparent !important;
+    border: none !important;
     box-shadow: none !important;
-    padding: 6px 10px !important;
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+    padding: 0 !important;
+    margin: 0 !important;
   }
 
-  .cv-print-card-title {
+  .cv-print-entry-title {
     font-size: 9pt !important;
     font-weight: 700 !important;
     color: #0f172a !important;
     font-family: inherit !important;
   }
 
-  .cv-print-card-sub {
+  .cv-print-entry-stack {
+    font-size: 8pt !important;
+    font-weight: 600 !important;
+    color: #475569 !important;
+    font-family: inherit !important;
+  }
+
+  .cv-print-entry-period {
+    font-size: 8pt !important;
+    font-weight: 600 !important;
+    color: #475569 !important;
+    font-family: inherit !important;
+  }
+
+  .cv-print-entry-sub {
     font-size: 8.5pt !important;
     font-weight: 600 !important;
     color: #1e3a8a !important;
     font-family: inherit !important;
   }
 
-  .cv-print-card-period {
-    font-size: 8pt !important;
-    font-weight: 600 !important;
-    color: #64748b !important;
+  .cv-print-entry-desc {
+    font-size: 8.2pt !important;
+    line-height: 1.3 !important;
+    color: #334155 !important;
     font-family: inherit !important;
+    margin-top: 1px !important;
   }
 
-  .cv-print-card-desc {
-    font-size: 8.5pt !important;
-    line-height: 1.35 !important;
+  .cv-print-bullets {
+    margin-top: 2px !important;
+    padding-left: 14px !important;
+    list-style-position: outside !important;
+    font-size: 8.2pt !important;
+    line-height: 1.28 !important;
     color: #334155 !important;
     font-family: inherit !important;
   }
 
-  .cv-print-skill-item {
-    font-size: 8pt !important;
+  .cv-print-bullets li {
+    margin: 0 !important;
+  }
+
+  /* Skills & Languages */
+  .cv-print-skills-box > * + * {
+    margin-top: 2px !important;
+  }
+
+  .cv-print-skill-row {
+    font-size: 8.2pt !important;
     line-height: 1.3 !important;
     font-family: inherit !important;
-    color: #334155 !important;
   }
 
-  .cv-print-skill-name {
+  .cv-print-skill-label {
     font-weight: 700 !important;
     color: #0f172a !important;
   }
 
-  .cv-print-item {
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+  .cv-print-skill-items {
+    color: #334155 !important;
   }
 
+  .cv-print-languages {
+    font-size: 8.5pt !important;
+    color: #1e293b !important;
+    font-family: inherit !important;
+  }
+
+  .cv-print-item,
   .cv-print-break-avoid {
     break-inside: avoid !important;
     page-break-inside: avoid !important;

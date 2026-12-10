@@ -4,19 +4,21 @@ import { useLanguage } from '../context/LanguageContext';
 import { getProjects } from '../data/portfolioData';
 import { getTranslations } from '../data/translations';
 
-// Vite dynamic glob import for all videos in src/data/proyectos
-const videoModules = import.meta.glob<string>('../data/proyectos/*/*.{mp4,webm,mov,MP4,WEBM,MOV}', {
+// Vite dynamic glob import for all project demos (GIFs and videos) in src/data/proyectos
+const mediaModules = import.meta.glob<string>('../data/proyectos/*/*.{gif,GIF,mp4,webm,mov,MP4,WEBM,MOV}', {
   eager: true,
   import: 'default',
 });
 
-const getVideoUrl = (folderName?: string): string | undefined => {
+const getMediaUrl = (folderName?: string): string | undefined => {
   if (!folderName) return undefined;
-  const match = Object.entries(videoModules).find(([path]) =>
+  const match = Object.entries(mediaModules).find(([path]) =>
     path.toLowerCase().includes(`/proyectos/${folderName.toLowerCase()}/`)
   );
   return match ? match[1] : undefined;
 };
+
+const isVideoFile = (url: string): boolean => /\.(mp4|webm|mov)(\?.*)?$/i.test(url);
 
 type CategoryKey = 'all' | 'design' | 'implementation';
 
@@ -131,7 +133,7 @@ export const Projects: React.FC = () => {
               }}
             >
               {filteredProjects.map((project) => {
-                const videoUrl = getVideoUrl(project.videoFolder);
+                const mediaUrl = project.videoUrl || getMediaUrl(project.videoFolder);
 
                 return (
                   <div
@@ -201,18 +203,26 @@ export const Projects: React.FC = () => {
                           </div>
                         </div>
 
-                        {/* Video Demo Player - Responsive aspect ratio */}
+                        {/* Demo Media Player (GIF / Video) - Responsive aspect ratio */}
                         <div className="relative w-full aspect-video max-h-36 sm:max-h-40 md:max-h-44 bg-[#1C1613] border-2 border-retro-border overflow-hidden shadow-[2px_2px_0px_#2C221E] my-1">
-                          {videoUrl ? (
-                            <video
-                              src={videoUrl}
-                              controls
-                              playsInline
-                              muted
-                              loop
-                              preload="metadata"
-                              className="w-full h-full object-cover"
-                            />
+                          {mediaUrl ? (
+                            isVideoFile(mediaUrl) ? (
+                              <video
+                                src={mediaUrl}
+                                controls
+                                playsInline
+                                muted
+                                loop
+                                preload="metadata"
+                                className="w-full h-full object-cover"
+                              />
+                            ) : (
+                              <img
+                                src={mediaUrl}
+                                alt={`${project.title} demo`}
+                                className="w-full h-full object-cover"
+                              />
+                            )
                           ) : (
                             <div className="w-full h-full flex flex-col items-center justify-center p-2 text-center bg-[#251D18] text-retro-sand font-pixel relative select-none">
                               {/* CRT Scanline Effect */}
