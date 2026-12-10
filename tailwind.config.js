@@ -44,6 +44,8 @@ export default {
         pixel: ['"Press Start 2P"', 'monospace'],
         arcade: ['VT323', 'monospace'],
         mono: ['"JetBrains Mono"', 'monospace'],
+        cvHeading: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+        cvBody: ['Inter', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
         'pixel': '4px 4px 0px #2C221E',

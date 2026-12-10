@@ -115,16 +115,16 @@
 }
 
 /* ==========================================================================
-   A4 PRINT STYLES FOR CV / RESUME (1-PAGE ATS-FRIENDLY HARVARD STYLE)
+   A4 PRINT STYLES FOR CV / RESUME (AIRY 1-PAGE BALANCED MODERN STYLE)
    ========================================================================== */
 @media print {
   @page {
     size: A4 portrait;
-    margin: 9mm 11mm;
+    margin: 12mm 14mm;
   }
 
   /* Hide background website and interactive controls */
-  header,
+  header.sticky,
   main,
   footer,
   .bg-grid,
@@ -136,10 +136,10 @@
   /* Reset document for clean printing */
   html, body {
     background: #ffffff !important;
-    color: #0f172a !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
-    font-size: 9.5pt !important;
-    line-height: 1.32 !important;
+    color: #1e293b !important;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 9.2pt !important;
+    line-height: 1.42 !important;
     height: auto !important;
     min-height: auto !important;
     overflow: visible !important;
@@ -174,7 +174,7 @@
     border: none !important;
     box-shadow: none !important;
     background: #ffffff !important;
-    color: #0f172a !important;
+    color: #1e293b !important;
     overflow: visible !important;
     padding: 0 !important;
     margin: 0 !important;
@@ -186,12 +186,12 @@
     max-height: none !important;
     padding: 0 !important;
     margin: 0 !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
-    color: #0f172a !important;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    color: #1e293b !important;
   }
 
   .cv-modal-body > * + * {
-    margin-top: 8px !important;
+    margin-top: 12px !important;
   }
 
   /* Header */
@@ -200,51 +200,51 @@
     flex-direction: row !important;
     align-items: center !important;
     justify-content: space-between !important;
-    gap: 12px !important;
+    gap: 14px !important;
     width: 100% !important;
     border-bottom: 1.5px solid #0f172a !important;
-    padding-bottom: 7px !important;
-    margin-bottom: 6px !important;
+    padding-bottom: 9px !important;
+    margin-bottom: 4px !important;
   }
 
   .cv-print-name {
-    font-size: 18pt !important;
-    font-weight: 800 !important;
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-size: 18.5pt !important;
+    font-weight: 700 !important;
     letter-spacing: -0.3px !important;
     color: #0f172a !important;
-    font-family: inherit !important;
-    line-height: 1.1 !important;
+    line-height: 1.15 !important;
   }
 
   .cv-print-title {
+    font-family: "Inter", sans-serif !important;
     font-size: 9.5pt !important;
     font-weight: 600 !important;
     color: #1e3a8a !important;
-    font-family: inherit !important;
-    margin-top: 2px !important;
+    margin-top: 3px !important;
   }
 
   .cv-print-contacts {
-    font-size: 8pt !important;
-    color: #334155 !important;
+    font-size: 8.2pt !important;
+    color: #475569 !important;
     font-weight: 500 !important;
     display: flex !important;
     flex-wrap: wrap !important;
-    gap: 2px 12px !important;
-    margin-top: 4px !important;
-    font-family: inherit !important;
+    gap: 3px 14px !important;
+    margin-top: 6px !important;
+    font-family: "Inter", sans-serif !important;
   }
 
   .cv-print-link,
   .cv-print-proj-link {
     color: #1e3a8a !important;
     text-decoration: none !important;
-    font-family: inherit !important;
   }
 
   .cv-print-proj-link {
+    font-family: "JetBrains Mono", monospace !important;
     font-size: 7.5pt !important;
-    font-weight: 600 !important;
+    font-weight: 500 !important;
   }
 
   /* Optional Photo */
@@ -258,14 +258,11 @@
     padding: 0 !important;
     background: transparent !important;
     border: 1px solid #cbd5e1 !important;
-    border-radius: 3px !important;
+    border-radius: 4px !important;
     box-shadow: none !important;
-    width: 21mm !important;
-    height: 21mm !important;
+    width: 22mm !important;
+    height: 22mm !important;
     overflow: hidden !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
   }
 
   .cv-print-photo {
@@ -273,42 +270,38 @@
     height: 100% !important;
     object-fit: cover !important;
     object-position: center center !important;
-    border: none !important;
-    box-shadow: none !important;
     display: block !important;
   }
 
   /* Section Headings */
   .cv-print-section-title {
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
     font-size: 9.5pt !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.6px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
     text-transform: uppercase !important;
     color: #0f172a !important;
-    border-bottom: 1px solid #94a3b8 !important;
-    padding-bottom: 2px !important;
-    margin-bottom: 5px !important;
-    font-family: inherit !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+    padding-bottom: 3px !important;
+    margin-bottom: 6px !important;
     break-after: avoid !important;
     page-break-after: avoid !important;
   }
 
   .cv-print-summary {
-    font-size: 8.5pt !important;
-    line-height: 1.35 !important;
-    color: #1e293b !important;
-    font-family: inherit !important;
+    font-size: 8.8pt !important;
+    line-height: 1.45 !important;
+    color: #334155 !important;
   }
 
-  /* Clean unboxed entries */
+  /* Entries with comfortable breathing room */
   .cv-print-list {
     display: flex !important;
     flex-direction: column !important;
-    gap: 5px !important;
+    gap: 8px !important;
   }
 
-  .cv-print-entry,
-  .cv-print-skills-box {
+  .cv-print-entry {
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
@@ -317,68 +310,72 @@
   }
 
   .cv-print-entry-title {
-    font-size: 9pt !important;
-    font-weight: 700 !important;
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-size: 9.4pt !important;
+    font-weight: 600 !important;
     color: #0f172a !important;
-    font-family: inherit !important;
   }
 
   .cv-print-entry-stack {
-    font-size: 8pt !important;
-    font-weight: 600 !important;
-    color: #475569 !important;
-    font-family: inherit !important;
+    font-family: "JetBrains Mono", monospace !important;
+    font-size: 7.8pt !important;
+    font-weight: 500 !important;
+    color: #64748b !important;
   }
 
   .cv-print-entry-period {
-    font-size: 8pt !important;
-    font-weight: 600 !important;
+    font-family: "JetBrains Mono", monospace !important;
+    font-size: 7.8pt !important;
+    font-weight: 500 !important;
     color: #475569 !important;
-    font-family: inherit !important;
   }
 
   .cv-print-entry-sub {
-    font-size: 8.5pt !important;
+    font-size: 8.6pt !important;
     font-weight: 600 !important;
     color: #1e3a8a !important;
-    font-family: inherit !important;
-  }
-
-  .cv-print-entry-desc {
-    font-size: 8.2pt !important;
-    line-height: 1.3 !important;
-    color: #334155 !important;
-    font-family: inherit !important;
     margin-top: 1px !important;
   }
 
-  .cv-print-bullets {
+  .cv-print-entry-desc {
+    font-size: 8.5pt !important;
+    line-height: 1.4 !important;
+    color: #475569 !important;
     margin-top: 2px !important;
+  }
+
+  .cv-print-bullets {
+    margin-top: 3px !important;
     padding-left: 14px !important;
     list-style-position: outside !important;
-    font-size: 8.2pt !important;
-    line-height: 1.28 !important;
+    font-size: 8.5pt !important;
+    line-height: 1.4 !important;
     color: #334155 !important;
-    font-family: inherit !important;
   }
 
-  .cv-print-bullets li {
-    margin: 0 !important;
-  }
-
-  /* Skills & Languages */
-  .cv-print-skills-box > * + * {
+  .cv-print-bullets li + li {
     margin-top: 2px !important;
+  }
+
+  /* Skills 2-column table-like alignment */
+  .cv-print-skills-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
   }
 
   .cv-print-skill-row {
-    font-size: 8.2pt !important;
-    line-height: 1.3 !important;
-    font-family: inherit !important;
+    display: grid !important;
+    grid-template-columns: 37mm 1fr !important;
+    gap: 10px !important;
+    font-size: 8.5pt !important;
+    line-height: 1.4 !important;
+    align-items: baseline !important;
   }
 
   .cv-print-skill-label {
-    font-weight: 700 !important;
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-weight: 600 !important;
     color: #0f172a !important;
   }
 
@@ -387,9 +384,10 @@
   }
 
   .cv-print-languages {
-    font-size: 8.5pt !important;
-    color: #1e293b !important;
-    font-family: inherit !important;
+    font-size: 8.6pt !important;
+    line-height: 1.4 !important;
+    color: #334155 !important;
+    gap: 4px 20px !important;
   }
 
   .cv-print-item,

@@ -300,64 +300,56 @@ const SKILL_CATEGORIES_EN: SkillCategory[] = [
 // -------------------------------------------------------------
 const CV_DATA_ES: CvData = {
   name: "David Bacas Posadas",
-  title: "Doble Grado en Ingeniería Informática y ADE (5º Curso) · Mención en Ingeniería del Software",
-  summary: "Estudiante de 5º curso del Doble Grado en Ingeniería Informática y ADE en la Universidad de Granada (UGR), especializado en Ingeniería del Software. Combino rigor técnico en algoritmia, sistemas distribuidos y desarrollo web con análisis financiero, visión de producto y experiencia académica internacional.",
+  title: "Doble Grado en Ingeniería Informática y ADE · Mención en Ingeniería del Software",
+  summary: "Estudiante de 5º curso en la Universidad de Granada (UGR) con perfil híbrido técnico y de negocio. Enfocado en desarrollo de software, algoritmia y sistemas distribuidos, con capacidad analítica financiera y experiencia académica internacional.",
   education: [
     {
       degree: "Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (ADE)",
       institution: "Universidad de Granada (UGR), España",
       period: "2022 – 2027 · 5º Curso",
-      details: "Mención en Ingeniería del Software · Estructuras de datos, sistemas distribuidos, POO, análisis financiero y dirección estratégica."
+      details: "Mención en Ingeniería del Software · Algoritmia, sistemas distribuidos, POO y análisis financiero."
     },
     {
-      degree: "Movilidad Académica Internacional — Tailandia (Intercambio / Erasmus)",
+      degree: "Movilidad Académica Internacional — Tailandia",
       institution: "Programa de Movilidad Internacional · UGR",
       period: "Ago. 2024 – Dic. 2024",
-      details: "Estudios universitarios cursados íntegramente en inglés en entorno multicultural; adaptación, autonomía y trabajo en equipo internacional."
+      details: "Estudios universitarios cursados en inglés en entorno multicultural; adaptación y trabajo en equipo."
     }
   ],
   projects: [
     {
       title: "Casino Online",
-      stack: "React · Vite · Node.js · API REST · JavaScript",
+      stack: "React · Vite · Node.js · API REST",
       githubUrl: "https://github.com/LasanaTeam/Casino",
       highlights: [
-        "Arquitectura cliente-servidor desacoplada con sincronización en tiempo real y gestión segura del flujo de apuestas.",
+        "Arquitectura cliente-servidor desacoplada con sincronización en tiempo real y flujo de apuestas.",
         "Paneles independientes para jugadores y administración desarrollados en equipo."
       ]
     },
     {
       title: "Incidencias Molvízar",
-      stack: "PHP · Twig · MySQL · JavaScript · HTML5/CSS3",
+      stack: "PHP · Twig · MySQL · JavaScript",
       githubUrl: "https://github.com/Leonin04/IncidenciasMolvizar",
       highlights: [
-        "Portal ciudadano para reporte y seguimiento de incidencias municipales con persistencia relacional en MySQL.",
-        "Backend en PHP con plantillas Twig y panel de gestión administrativa para el ayuntamiento."
+        "Portal ciudadano de reporte y seguimiento de incidencias municipales con persistencia en MySQL.",
+        "Backend en PHP con plantillas Twig y panel de gestión para el ayuntamiento."
       ]
     },
     {
       title: "IrrGarten",
-      stack: "Java · Ruby · Swing GUI · CLI · Patrones de Diseño",
+      stack: "Java · Ruby · Swing GUI · CLI",
       githubUrl: "https://github.com/Leonin04/IrrGarten",
       highlights: [
-        "Juego de laberinto y combate por turnos implementado en paralelo en Java y Ruby manteniendo paridad funcional.",
-        "Aplicación estricta de POO avanzada, polimorfismo y desacoplamiento entre lógica e interfaz (GUI Swing y CLI)."
+        "Juego de laberinto por turnos implementado en paralelo en Java y Ruby con paridad funcional.",
+        "Diseño modular con POO avanzada, polimorfismo y desacoplamiento entre lógica e interfaz."
       ]
     },
     {
       title: "FrogOff",
-      stack: "Three.js · WebGL · JavaScript · Modelado 3D · Python",
+      stack: "Three.js · WebGL · JavaScript · Python",
       githubUrl: "https://github.com/Leonin04/FrogOff",
       highlights: [
-        "Videojuego 3D en navegador sobre WebGL con modelado íntegro, físicas, detección de colisiones y cámara fluida."
-      ]
-    },
-    {
-      title: "Goiko Finder",
-      stack: "UX Research · Usability Testing · Figma · HTML/CSS",
-      githubUrl: "https://github.com/DIUGrupoColesterMax/UX_CaseStudyColesterMax",
-      highlights: [
-        "Auditoría heurística y rediseño de arquitectura de interacción con búsqueda predictiva y prototipo de alta fidelidad."
+        "Videojuego 3D en navegador con modelado íntegro, detección de colisiones y cámara fluida sobre WebGL."
       ]
     }
   ],
@@ -367,84 +359,76 @@ const CV_DATA_ES: CvData = {
       items: "C++, Java, Ruby, JavaScript, PHP, SQL, Bash / Shell"
     },
     {
-      label: "Web, Gráficos & Herramientas",
-      items: "React, Vite, Node.js, Twig, MySQL, Three.js / WebGL, HTML5, CSS3, Godot Engine, Figma, Git, Linux"
+      label: "Web & Herramientas",
+      items: "React, Vite, Node.js, Twig, MySQL, Three.js / WebGL, HTML5/CSS3, Git, Linux, Figma"
     },
     {
-      label: "Ingeniería & Sistemas",
-      items: "Estructuras de Datos (árboles AVL, grafos), Algoritmia (Dijkstra, A*, Greedy, D&C, Backtracking), POO, Patrones de Diseño, UML, Sistemas Distribuidos"
+      label: "Ingeniería & Datos",
+      items: "Estructuras de Datos, Algoritmia (Dijkstra, A*, Backtracking), POO, Patrones de Diseño, UML, Sistemas Distribuidos"
     },
     {
-      label: "ADE & Gestión",
-      items: "Análisis de Estados Financieros (Balance, PyG), Valoración de Flujos y Proyectos, Micro/Macroeconomía, Trabajo en Equipo"
+      label: "ADE & Negocio",
+      items: "Análisis de Estados Financieros, Valoración de Proyectos, Micro y Macroeconomía, Trabajo en Equipo"
     }
   ],
   languages: [
     { name: "Español", level: "Nativo" },
-    { name: "Inglés", level: "B2 (TOEFL) · Competencia profesional y académica (movilidad en Tailandia)" }
+    { name: "Inglés", level: "B2 (TOEFL) · Uso académico y profesional (movilidad en Tailandia)" }
   ]
 };
 
 const CV_DATA_EN: CvData = {
   name: "David Bacas Posadas",
-  title: "Double Degree in Computer Engineering & Business Administration (5th Year) · Software Engineering Major",
-  summary: "5th-year Double Degree student in Computer Engineering and Business Administration (BBA) at the University of Granada (UGR), majoring in Software Engineering. I combine technical rigor in algorithms, distributed systems, and web development with financial acumen, product vision, and international academic experience.",
+  title: "Double Degree in Computer Engineering & BBA · Software Engineering Major",
+  summary: "5th-year student at the University of Granada (UGR) combining software engineering rigor with business and financial acumen. Focused on full-stack development, algorithms, and distributed systems, backed by international academic experience.",
   education: [
     {
       degree: "Double Degree in Computer Engineering and Business Administration (BBA)",
       institution: "University of Granada (UGR), Spain",
       period: "2022 – 2027 · 5th Year",
-      details: "Major in Software Engineering · Data structures, distributed systems, OOP, financial analysis, and corporate strategy."
+      details: "Major in Software Engineering · Algorithms, distributed systems, OOP, and financial analysis."
     },
     {
-      degree: "International Academic Mobility — Thailand (Exchange / Erasmus)",
+      degree: "International Academic Mobility — Thailand",
       institution: "International Mobility Program · UGR",
       period: "Aug 2024 – Dec 2024",
-      details: "University coursework completed in English within a multicultural environment; adaptability, autonomy, and cross-cultural teamwork."
+      details: "University coursework completed in English within a multicultural environment; cross-cultural teamwork."
     }
   ],
   projects: [
     {
       title: "Casino Online",
-      stack: "React · Vite · Node.js · REST API · JavaScript",
+      stack: "React · Vite · Node.js · REST API",
       githubUrl: "https://github.com/LasanaTeam/Casino",
       highlights: [
-        "Decoupled client-server architecture with real-time synchronization and secure betting flow management.",
-        "Built dedicated views and management dashboards for both players and administrators."
+        "Decoupled client-server architecture with real-time synchronization and secure betting workflows.",
+        "Dedicated views and management dashboards for both players and administrators."
       ]
     },
     {
       title: "Incidencias Molvízar",
-      stack: "PHP · Twig · MySQL · JavaScript · HTML5/CSS3",
+      stack: "PHP · Twig · MySQL · JavaScript",
       githubUrl: "https://github.com/Leonin04/IncidenciasMolvizar",
       highlights: [
-        "Citizen municipal incident reporting and tracking portal backed by relational MySQL persistence.",
-        "PHP backend with Twig templating and an administrative dashboard for town council operations."
+        "Citizen municipal incident reporting and tracking portal with relational MySQL persistence.",
+        "PHP backend using Twig templates and an administrative dashboard for town council management."
       ]
     },
     {
       title: "IrrGarten",
-      stack: "Java · Ruby · Swing GUI · CLI · Design Patterns",
+      stack: "Java · Ruby · Swing GUI · CLI",
       githubUrl: "https://github.com/Leonin04/IrrGarten",
       highlights: [
-        "Turn-based survival maze game implemented across both Java and Ruby with full feature parity.",
-        "Applied advanced OOP, polymorphism, and clean separation between game logic and UI (Swing GUI & CLI)."
+        "Turn-based survival maze game built across both Java and Ruby with full functional parity.",
+        "Modular architecture applying advanced OOP, polymorphism, and UI/logic separation."
       ]
     },
     {
       title: "FrogOff",
-      stack: "Three.js · WebGL · JavaScript · 3D Modeling · Python",
+      stack: "Three.js · WebGL · JavaScript · Python",
       githubUrl: "https://github.com/Leonin04/FrogOff",
       highlights: [
-        "In-browser 3D WebGL maze game featuring custom 3D models, physics, collision detection, and smooth camera controls."
-      ]
-    },
-    {
-      title: "Goiko Finder",
-      stack: "UX Research · Usability Testing · Figma · HTML/CSS",
-      githubUrl: "https://github.com/DIUGrupoColesterMax/UX_CaseStudyColesterMax",
-      highlights: [
-        "Heuristic usability audit and interaction architecture redesign with predictive search and high-fidelity prototyping."
+        "In-browser 3D WebGL game featuring custom 3D modeling, collision physics, and smooth camera controls."
       ]
     }
   ],
@@ -454,21 +438,21 @@ const CV_DATA_EN: CvData = {
       items: "C++, Java, Ruby, JavaScript, PHP, SQL, Bash / Shell"
     },
     {
-      label: "Web, Graphics & Tools",
-      items: "React, Vite, Node.js, Twig, MySQL, Three.js / WebGL, HTML5, CSS3, Godot Engine, Figma, Git, Linux"
+      label: "Web & Tools",
+      items: "React, Vite, Node.js, Twig, MySQL, Three.js / WebGL, HTML5/CSS3, Git, Linux, Figma"
     },
     {
-      label: "Engineering & Systems",
-      items: "Data Structures (AVL trees, graphs), Algorithms (Dijkstra, A*, Greedy, D&C, Backtracking), OOP, Design Patterns, UML, Distributed Systems"
+      label: "Engineering & CS",
+      items: "Data Structures, Algorithms (Dijkstra, A*, Backtracking), OOP, Design Patterns, UML, Distributed Systems"
     },
     {
-      label: "Business & Management",
-      items: "Financial Statement Analysis (Balance Sheet, P&L), Cash Flow & Project Valuation, Micro/Macroeconomics, Teamwork"
+      label: "Business & BBA",
+      items: "Financial Statement Analysis, Project Valuation, Micro & Macroeconomics, Teamwork"
     }
   ],
   languages: [
     { name: "Spanish", level: "Native" },
-    { name: "English", level: "B2 (TOEFL) · Professional & academic proficiency (international mobility in Thailand)" }
+    { name: "English", level: "B2 (TOEFL) · Academic & professional proficiency (mobility in Thailand)" }
   ]
 };
 
