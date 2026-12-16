@@ -88,6 +88,17 @@ const PERSONAL_INFO_EN: PersonalInfo = {
 // -------------------------------------------------------------
 const PROJECTS_ES: Project[] = [
   {
+    id: "kindle-pet",
+    title: "KindlePet",
+    category: "Diseño",
+    challenge: "Diseño UX/UI para tinta electrónica (e-ink), validado mediante testing en dispositivos reales y feedback de usuarios.",
+    functionality: "Mascota virtual interactiva orientada a fomentar el hábito lector con una interfaz clara, accesible y sin fricciones.",
+    technologies: ["UX/UI Design", "Testing E-Ink", "User Feedback", "Usabilidad", "Iteración con Usuarios", "Diseño de Producto"],
+    githubUrl: "https://github.com/Leonin04/KindlePet",
+    videoFolder: "KindlePet",
+    featured: true
+  },
+  {
     id: "goiko-finder",
     title: "Goiko Finder",
     category: "Diseño",
@@ -145,6 +156,17 @@ const PROJECTS_ES: Project[] = [
 ];
 
 const PROJECTS_EN: Project[] = [
+  {
+    id: "kindle-pet",
+    title: "KindlePet",
+    category: "Design",
+    challenge: "UX/UI designed for e-ink displays, validated through real-device testing and continuous feedback from real users.",
+    functionality: "Interactive virtual pet built to encourage reading habits through a clear, accessible, friction-free interface.",
+    technologies: ["UX/UI Design", "E-Ink Testing", "User Feedback", "Usability", "User Iteration", "Product Design"],
+    githubUrl: "https://github.com/Leonin04/KindlePet",
+    videoFolder: "KindlePet",
+    featured: true
+  },
   {
     id: "goiko-finder",
     title: "Goiko Finder",
@@ -318,6 +340,15 @@ const CV_DATA_ES: CvData = {
   ],
   projects: [
     {
+      title: "KindlePet",
+      stack: "UX/UI Design · Testing en E-Ink · Feedback de Usuarios · Producto",
+      githubUrl: "https://github.com/Leonin04/KindlePet",
+      highlights: [
+        "Diseño de interfaz centrada en la máxima usabilidad para pantallas de tinta electrónica (e-ink), validada con testing en dispositivos reales.",
+        "Iteración continua del producto a partir de la interacción y el feedback directo de usuarios reales."
+      ]
+    },
+    {
       title: "Casino Online",
       stack: "React · Vite · Node.js · API REST",
       githubUrl: "https://github.com/LasanaTeam/Casino",
@@ -396,6 +427,15 @@ const CV_DATA_EN: CvData = {
     }
   ],
   projects: [
+    {
+      title: "KindlePet",
+      stack: "UX/UI Design · E-Ink Testing · User Feedback · Product",
+      githubUrl: "https://github.com/Leonin04/KindlePet",
+      highlights: [
+        "High-usability interface designed for e-ink displays, validated through hands-on testing on real e-ink devices.",
+        "Continuous product iteration driven by direct interaction and feedback from real users."
+      ]
+    },
     {
       title: "Casino Online",
       stack: "React · Vite · Node.js · REST API",
