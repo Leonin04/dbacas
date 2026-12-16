@@ -164,10 +164,10 @@ export const Projects: React.FC = () => {
                     style={{ width: `${100 / visibleCount}%` }}
                     className="flex-shrink-0 px-2 sm:px-2.5"
                   >
-                    <article className="bg-retro-panel pixel-box p-2 sm:p-2.5 flex flex-col justify-between h-full hover:border-retro-cyan hover:shadow-[4px_4px_0px_#2C221E] transition-all relative">
+                    <article className="bg-retro-panel pixel-box p-2.5 sm:p-3 flex flex-col justify-between h-full hover:border-retro-cyan hover:shadow-[4px_4px_0px_#2C221E] transition-all relative">
                       <div>
                         {/* Top Header: Category Tag & Source/Demo Links */}
-                        <div className="flex items-center justify-between gap-2 mb-1">
+                        <div className="flex items-center justify-between gap-2 mb-1.5">
                           <span className="px-2 py-0.5 bg-retro-yellowLight border border-retro-border text-retro-yellow font-pixel text-[8px] uppercase font-bold">
                             &gt; {project.category}
                           </span>
@@ -199,14 +199,14 @@ export const Projects: React.FC = () => {
                         </div>
 
                         {/* Project Title */}
-                        <h3 className="font-pixel text-sm sm:text-base text-retro-ink mb-1 leading-tight font-bold">
+                        <h3 className="font-pixel text-sm sm:text-base text-retro-ink mb-1.5 leading-tight font-bold">
                           {project.title}
                         </h3>
 
                         {/* Stacked Sub-Cards: Reto Técnico y Funcionalidad */}
-                        <div className="space-y-1 mb-1">
+                        <div className="space-y-1.5 mb-1.5">
                           {/* Sub-Card 1: Reto Técnico */}
-                          <div className="px-1.5 py-1 bg-retro-surface/90 border border-retro-border/40 font-arcade text-xs sm:text-sm leading-snug shadow-[1px_1px_0px_#2C221E]">
+                          <div className="p-1.5 bg-retro-surface/90 border border-retro-border/40 font-arcade text-xs sm:text-sm lg:text-[15px] leading-snug shadow-[1px_1px_0px_#2C221E]">
                             <span className="font-pixel text-[7px] sm:text-[8px] text-retro-red uppercase block mb-0.5 font-bold">
                               {t.projects.techChallenge}
                             </span>
@@ -216,7 +216,7 @@ export const Projects: React.FC = () => {
                           </div>
 
                           {/* Sub-Card 2: Funcionalidad */}
-                          <div className="px-1.5 py-1 bg-retro-surface/90 border border-retro-border/40 font-arcade text-xs sm:text-sm leading-snug shadow-[1px_1px_0px_#2C221E]">
+                          <div className="p-1.5 bg-retro-surface/90 border border-retro-border/40 font-arcade text-xs sm:text-sm lg:text-[15px] leading-snug shadow-[1px_1px_0px_#2C221E]">
                             <span className="font-pixel text-[7px] sm:text-[8px] text-retro-cyan uppercase block mb-0.5 font-bold">
                               {t.projects.functionality}
                             </span>
@@ -227,7 +227,7 @@ export const Projects: React.FC = () => {
                         </div>
 
                         {/* Demo Media Player (GIF / Video) - Responsive aspect ratio */}
-                        <div className="relative w-full aspect-video max-h-32 sm:max-h-36 lg:max-h-[clamp(96px,17vh,148px)] bg-[#1C1613] border-2 border-retro-border overflow-hidden shadow-[2px_2px_0px_#2C221E] my-0.5">
+                        <div className="relative w-full aspect-video max-h-36 sm:max-h-40 lg:max-h-[clamp(128px,24vh,204px)] bg-[#1C1613] border-2 border-retro-border overflow-hidden shadow-[2px_2px_0px_#2C221E] my-1.5">
                           {mediaUrl ? (
                             isVideoFile(mediaUrl) ? (
                               <video
@@ -278,7 +278,7 @@ export const Projects: React.FC = () => {
                       </div>
 
                       {/* Bottom: Tech Stack badges */}
-                      <div className="mt-1 pt-1 border-t-2 border-retro-border">
+                      <div className="mt-1.5 pt-1.5 border-t-2 border-retro-border">
                         <div className="flex flex-wrap gap-1">
                           {project.technologies.map((tech) => (
                             <span
