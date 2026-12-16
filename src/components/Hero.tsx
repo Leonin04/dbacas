@@ -17,7 +17,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCv }) => {
   return (
     <section
       id="inicio"
-      className="relative min-h-[calc(100vh-56px)] snap-start flex flex-col justify-center py-4 sm:py-6 lg:py-5 border-b-4 border-retro-border bg-retro-bg"
+      className="relative min-h-[calc(100vh-60px)] snap-start snap-always flex flex-col justify-center py-4 sm:py-6 lg:py-5 border-b-4 border-retro-border bg-retro-bg"
     >
       <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col justify-between">
         {/* Retro HUD Status Bar */}

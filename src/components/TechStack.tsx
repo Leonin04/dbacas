@@ -97,9 +97,9 @@ export const TechStack: React.FC = () => {
   return (
     <section
       id="skills"
-      className="relative min-h-[calc(100vh-56px)] lg:h-[calc(100vh-56px)] lg:max-h-[calc(100vh-56px)] snap-start flex flex-col justify-between py-4 sm:py-6 lg:py-3 border-b-4 border-retro-border bg-retro-bg overflow-visible lg:overflow-hidden"
+      className="relative min-h-[calc(100vh-60px)] snap-start snap-always flex flex-col justify-between py-4 sm:py-6 lg:py-3 border-b-4 border-retro-border bg-retro-bg"
     >
-      <div className="w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 flex flex-col justify-between h-full">
+      <div className="w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 flex flex-col justify-between flex-1">
         {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-2 mb-2 sm:mb-2.5">
           <div>

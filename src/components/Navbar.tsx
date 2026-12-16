@@ -35,7 +35,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
         });
       } else {
         const header = document.querySelector('header');
-        const headerHeight = header ? header.offsetHeight : 56;
+        const headerHeight = header ? header.offsetHeight : 60;
         const elementTop = element.getBoundingClientRect().top + window.scrollY;
         window.scrollTo({
           top: Math.round(elementTop - headerHeight),

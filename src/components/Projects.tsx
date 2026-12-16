@@ -106,20 +106,20 @@ export const Projects: React.FC = () => {
     <section
       ref={sectionRef}
       id="proyectos"
-      className="relative min-h-[calc(100vh-56px)] lg:h-[calc(100vh-56px)] lg:max-h-[calc(100vh-56px)] snap-start flex flex-col justify-between py-4 sm:py-6 lg:py-3 border-b-4 border-retro-border bg-retro-bgAlt overflow-visible lg:overflow-hidden"
+      className="relative min-h-[calc(100vh-60px)] snap-start snap-always flex flex-col justify-between py-4 sm:py-6 lg:py-3 border-b-4 border-retro-border bg-retro-bgAlt"
     >
-      <div className="w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 flex flex-col justify-between h-full">
+      <div className="w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 flex flex-col justify-between flex-1">
         {/* Section Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3.5 sm:mb-5 lg:mb-4 shrink-0">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3 sm:mb-4 lg:mb-2 shrink-0">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 mb-3.5 sm:mb-4 bg-retro-panel border-2 border-retro-border text-retro-green font-pixel text-[8px] sm:text-[9px] font-bold shadow-[2px_2px_0px_#2C221E]">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 mb-2 lg:mb-1.5 bg-retro-panel border-2 border-retro-border text-retro-green font-pixel text-[8px] sm:text-[9px] font-bold shadow-[2px_2px_0px_#2C221E]">
               <span className="w-2 h-2 bg-retro-greenPastel border border-retro-border inline-block animate-pulse" />
               <span>{t.projects.stage}</span>
             </div>
             <h2 className="font-pixel text-base sm:text-xl text-retro-ink leading-tight">
               {t.projects.title}
             </h2>
-            <p className="font-arcade text-sm sm:text-base lg:text-lg text-[#3D3028] font-bold mt-1.5 max-w-2xl leading-snug">
+            <p className="font-arcade text-sm sm:text-base lg:text-lg text-[#3D3028] font-bold mt-1 max-w-2xl leading-snug">
               {t.projects.subtitle}
             </p>
           </div>
@@ -143,7 +143,7 @@ export const Projects: React.FC = () => {
         </div>
 
         {/* Carousel Viewport & Slider */}
-        <div className="relative w-full overflow-hidden my-auto py-0.5">
+        <div className="relative w-full overflow-x-clip my-auto py-1.5">
           {filteredProjects.length === 0 ? (
             <div className="p-6 text-center bg-retro-panel pixel-box font-arcade text-lg text-retro-inkMuted">
               {t.projects.noProjects}
@@ -227,7 +227,7 @@ export const Projects: React.FC = () => {
                         </div>
 
                         {/* Demo Media Player (GIF / Video) - Responsive aspect ratio */}
-                        <div className="relative w-full aspect-video max-h-36 sm:max-h-40 md:max-h-44 bg-[#1C1613] border-2 border-retro-border overflow-hidden shadow-[2px_2px_0px_#2C221E] my-1">
+                        <div className="relative w-full aspect-video max-h-36 sm:max-h-40 lg:max-h-[clamp(112px,22vh,176px)] bg-[#1C1613] border-2 border-retro-border overflow-hidden shadow-[2px_2px_0px_#2C221E] my-1">
                           {mediaUrl ? (
                             isVideoFile(mediaUrl) ? (
                               <video
